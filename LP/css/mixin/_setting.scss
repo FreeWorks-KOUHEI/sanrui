@@ -1,0 +1,647 @@
+@use "./mixin" as *;
+
+$baseColor1: #f8f5f3;
+$baseColor2: #ece2dc;
+$baseColor3: #a8886e;
+$baseColor4: #db534e;
+
+$common_border: #6e6966;
+$cart_border: #979797;
+
+$font_black: #222222;
+$font-lightBlack: #414141;
+$font_orange: #ee7800;
+$font_blue: #0981a7;
+$txtLink: #054ea1;
+
+$red: #cb2f2f;
+$white: #ffffff;
+
+$font-gothic: "Noto Sans JP", sans-serif;
+$font-en: "Roboto", sans-serif;
+$font-yugothic: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+
+@mixin moreBtn_red {
+  .more_btn {
+    width: 450px;
+    height: 64px;
+    margin: 0 auto;
+    a {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid $baseColor4;
+      background: $baseColor4 url("/img/common/arr_wr_w.png") center right 20px no-repeat;
+      background-size: 14px auto;
+      border-radius: 5px;
+      transition-duration: 0.3s;
+      font-size: 16px;
+      font-weight: 500;
+      color: $white;
+      &:hover {
+        background: $white url("/img/common/arr_wr_r.png") center right 20px no-repeat;
+        background-size: 14px auto;
+        color: $font_black;
+      }
+    }
+    @include mq("tab") {
+      width: 450 * 100vw / 1240;
+      height: 64 * 100vw / 1240;
+      a {
+        background: $baseColor4 url("/img/common/arr_wr_w.png") center right 20 * 100vw / 1240 no-repeat;
+        background-size: 14 * 100vw / 1240 auto;
+        border-radius: 5 * 100vw / 1240;
+        font-size: 16 * 100vw / 1240;
+        &:hover {
+          background: $white url("/img/common/arr_wr_r.png") center right 20 * 100vw / 1240 no-repeat;
+          background-size: 14 * 100vw / 1240 auto;
+        }
+      }
+    }
+    @include mq("sp") {
+      width: 300 * 100vw / 375;
+      height: 60 * 100vw / 375;
+      a {
+        background: $baseColor4 url("/img/common/arr_wr_w.png") center right 10 * 100vw / 375 no-repeat;
+        background-size: 10 * 100vw / 375 auto;
+        border-radius: 5 * 100vw / 375;
+        font-size: 14 * 100vw / 375;
+        &:hover {
+          background: $white url("/img/common/arr_wr_r.png") center right 10 * 100vw / 375 no-repeat;
+          background-size: 10 * 100vw / 375 auto;
+        }
+      }
+    }
+  }
+}
+@mixin moreBtn_white {
+  .more_btn {
+    width: 450px;
+    height: 64px;
+    margin: 0 auto;
+    a {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid #cbb29e;
+      background: $white url("/img/common/arr_bw_b.png") center right 20px no-repeat;
+      background-size: 14px auto;
+      border-radius: 5px;
+      transition-duration: 0.3s;
+      font-size: 16px;
+      font-weight: 500;
+      color: $font_black;
+      &:hover {
+        background: #cbb29e url("/img/common/arr_bw_w.png") center right 20px no-repeat;
+        background-size: 14px auto;
+        color: $white;
+      }
+    }
+    @include mq("tab") {
+      width: 450 * 100vw / 1240;
+      height: 64 * 100vw / 1240;
+      a {
+        background: $white url("/img/common/arr_bw_b.png") center right 20 * 100vw / 1240 no-repeat;
+        background-size: 14 * 100vw / 1240 auto;
+        border-radius: 5 * 100vw / 1240;
+        font-size: 16 * 100vw / 1240;
+        &:hover {
+          background: #cbb29e url("/img/common/arr_bw_w.png") center right 20 * 100vw / 1240 no-repeat;
+          background-size: 14 * 100vw / 1240 auto;
+        }
+      }
+    }
+    @include mq("sp") {
+      width: 300 * 100vw / 375;
+      height: 60 * 100vw / 375;
+      a {
+        background: $white url("/img/common/arr_bw_b.png") center right 10 * 100vw / 375 no-repeat;
+        background-size: 10 * 100vw / 375 auto;
+        border-radius: 5 * 100vw / 375;
+        font-size: 14 * 100vw / 375;
+        &:hover {
+          background: #cbb29e url("/img/common/arr_bw_w.png") center right 10 * 100vw / 375 no-repeat;
+          background-size: 10 * 100vw / 375 auto;
+        }
+      }
+    }
+  }
+}
+@mixin moreBtn_w-red {
+  .more_btn {
+    width: 450px;
+    height: 64px;
+    margin: 0 auto;
+    a {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid $baseColor4;
+      background: $white url("/img/common/arr_wr_r.png") center right 20px no-repeat;
+      background-size: 14px auto;
+      border-radius: 5px;
+      transition-duration: 0.3s;
+      font-size: 16px;
+      font-weight: 500;
+      color: $baseColor4;
+      &:hover {
+        background: $baseColor4 url("/img/common/arr_wr_w.png") center right 20px no-repeat;
+        background-size: 14px auto;
+        color: $white;
+      }
+    }
+    @include mq("tab") {
+      width: 450 * 100vw / 1240;
+      height: 64 * 100vw / 1240;
+      a {
+        background: $white url("/img/common/arr_wr_r.png") center right 20 * 100vw / 1240 no-repeat;
+        background-size: 14 * 100vw / 1240 auto;
+        border-radius: 5 * 100vw / 1240;
+        font-size: 16 * 100vw / 1240;
+        &:hover {
+          background: $baseColor4 url("/img/common/arr_wr_w.png") center right 20 * 100vw / 1240 no-repeat;
+          background-size: 14 * 100vw / 1240 auto;
+        }
+      }
+    }
+    @include mq("sp") {
+      width: 300 * 100vw / 375;
+      height: 60 * 100vw / 375;
+      a {
+        background: $white url("/img/common/arr_wr_r.png") center right 10 * 100vw / 375 no-repeat;
+        background-size: 10 * 100vw / 375 auto;
+        border-radius: 5 * 100vw / 375;
+        font-size: 14 * 100vw / 375;
+        &:hover {
+          background: #cbb29e url("/img/common/arr_wr_w.png") center right 10 * 100vw / 375 no-repeat;
+          background-size: 10 * 100vw / 375 auto;
+        }
+      }
+    }
+  }
+}
+
+@mixin cateBtn {
+  a {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 20px;
+    height: 100%;
+    border: 1px solid #cbb29e;
+    border-radius: 5px;
+    background: $white url("/img/common/arr_bw_b.png") center right 20px no-repeat;
+    background-size: 14px auto;
+    transition-duration: 0.3s;
+    span {
+      font-size: 16px;
+      font-weight: 500;
+      transition-duration: 0.3s;
+    }
+    &:hover {
+      background: #cbb29e url("/img/common/arr_bw_w.png") center right 20px no-repeat;
+      background-size: 14px auto;
+      span {
+        color: $white;
+      }
+    }
+  }
+  @include mq("tab") {
+    a {
+      padding: 0 20 * 100vw / 1240;
+      border-radius: 5 * 100vw / 1240;
+      background: $white url("/img/common/arr_bw_b.png") center right 20 * 100vw / 1240 no-repeat;
+      background-size: 14 * 100vw / 1240 auto;
+      span {
+        font-size: 16 * 100vw / 1240;
+      }
+      &:hover {
+        background: #cbb29e url("/img/common/arr_bw_w.png") center right 20 * 100vw / 1240 no-repeat;
+        background-size: 14 * 100vw / 1240 auto;
+      }
+    }
+  }
+  @include mq("sp") {
+    a {
+      gap: 7 * 100vw / 375;
+      padding: 0 10 * 100vw / 375;
+      border-radius: 3 * 100vw / 375;
+      background: $white url("/img/common/arr_bw_b.png") center right 10 * 100vw / 375 no-repeat;
+      background-size: 10 * 100vw / 375 auto;
+      .img_wrap {
+        width: 22 * 100vw / 375;
+      }
+      span {
+        font-size: 12 * 100vw / 375;
+      }
+      &:hover {
+        background: #cbb29e url("/img/common/arr_bw_w.png") center right 10 * 100vw / 375 no-repeat;
+        background-size: 10 * 100vw / 375 auto;
+        span {
+          color: $white;
+        }
+      }
+    }
+  }
+}
+
+@mixin opcTitle {
+  display: block;
+  width: 100%;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 700;
+  text-align: left;
+  padding: 0 0 15px;
+  border-bottom: 1px solid #979797;
+  margin: 0 0 30px;
+  @include mq("tab") {
+    font-size: 20 * 100vw / 1240;
+    padding: 0 0 15 * 100vw / 1240;
+    margin: 0 0 30 * 100vw / 1240;
+  }
+  @include mq("sp") {
+    font-size: 16 * 100vw / 375;
+    padding: 0 0 8 * 100vw / 375;
+    margin: 0 0 20 * 100vw / 375;
+  }
+}
+
+@mixin opcSubTitle {
+  display: block;
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 700;
+  text-align: left;
+  padding: 0;
+  margin: 0 0 15px;
+  @include mq("tab") {
+    font-size: 15 * 100vw / 1240;
+    margin: 0 0 15 * 100vw / 1240;
+  }
+  @include mq("sp") {
+    font-size: 13 * 100vw / 375;
+    margin: 0 0 10 * 100vw / 375;
+  }
+}
+
+@mixin orange_btn {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 400 / 62;
+  margin: 0;
+  padding: 0;
+  background: $font_orange;
+  border: 1px solid $font_orange;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  color: $white;
+  transition-duration: 0.3s;
+  &:hover {
+    background: $white;
+    color: $font_orange;
+  }
+  @include mq("sp") {
+    border-radius: 10 * 100vw / 375;
+    font-size: 13 * 100vw / 375;
+  }
+}
+@mixin black_btn {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 400 / 62;
+  margin: 0;
+  padding: 0;
+  background: $font_black;
+  border: 1px solid $font_black;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  color: $white;
+  transition-duration: 0.3s;
+  &:hover {
+    background: $white;
+    color: $font_black;
+  }
+  @include mq("sp") {
+    border-radius: 10 * 100vw / 375;
+    font-size: 13 * 100vw / 375;
+  }
+}
+@mixin white_btn {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 400 / 50;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid $cart_border;
+  border-radius: 15px;
+  background: $white;
+  color: $txtLink;
+  font-size: 15px;
+  font-weight: 700;
+  transition-duration: 0.3s;
+  &:hover {
+    background: $cart_border;
+    color: $white;
+  }
+  @include mq("sp") {
+    border-radius: 10 * 100vw / 375;
+    font-size: 13 * 100vw / 375;
+  }
+}
+
+@mixin common_h2 {
+  display: block;
+  padding: 0;
+  width: 100%;
+  @include mq("sp") {
+    width: 100%;
+    padding: 0 20 * 100vw / 375;
+  }
+  &:has(.view_more) {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    @include mq("tab") {
+      margin-bottom: 30 * 100vw / 1240;
+    }
+    @include mq("sp") {
+      margin-bottom: 20 * 100vw / 375;
+    }
+    .common_h2 {
+      margin-bottom: 0;
+    }
+    .view_more {
+      flex-shrink: 0;
+      width: fit-content;
+      height: 38px;
+      a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 9px 20px;
+        height: 100%;
+        border: 1px solid $common_border;
+        border-radius: 18px;
+        font-size: 13px;
+        line-height: 1.5;
+        letter-spacing: 0;
+        font-weight: 600;
+        color: $txtLink;
+        &:hover {
+          background: $common_border;
+          color: $white;
+        }
+      }
+      @include mq("tab") {
+        height: 38 * 100vw / 1240;
+        a {
+          padding: 9 * 100vw / 1240 20 * 100vw / 1240;
+          border-radius: 18 * 100vw / 1240;
+          font-size: 13 * 100vw / 1240;
+          line-height: 17 * 100vw / 1240;
+        }
+      }
+      @include mq("sp") {
+        height: 39 * 100vw / 375;
+        a {
+          border-radius: 19 * 100vw / 375;
+          padding: 10 * 100vw / 375 20 * 100vw / 375;
+          font-size: 13 * 100vw / 375;
+          line-height: 19 * 100vw / 375;
+          letter-spacing: 0;
+        }
+      }
+    }
+  }
+  &::before {
+    display: none;
+  }
+  .common_h2 {
+    font-family: $font-yugothic;
+    font-size: 32px;
+    line-height: 42px;
+    letter-spacing: 0.02em;
+    font-weight: 700;
+    text-align: left;
+    margin-bottom: 30px;
+    small {
+      display: inline-block;
+      font-size: 13px;
+    }
+    span {
+      display: block;
+      margin: 0;
+      padding: 5px 0 0 0;
+      background: transparent;
+      font-family: $font-en;
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      color: $font_orange;
+      text-align: left;
+    }
+    &.center {
+      text-align: center;
+      span {
+        text-align: center;
+      }
+    }
+    @include mq("tab") {
+      font-size: 32 * 100vw / 1240;
+      line-height: 42 * 100vw / 1240;
+      margin-bottom: 30 * 100vw / 1240;
+      small {
+        font-size: 13 * 100vw / 1240;
+      }
+      span {
+        padding: 5 * 100vw / 1240 0 0 0;
+        font-size: 14 * 100vw / 1240;
+        line-height: 20 * 100vw / 1240;
+      }
+    }
+    @include mq("sp") {
+      font-size: 20 * 100vw / 375;
+      line-height: 26 * 100vw / 375;
+      margin-bottom: 20 * 100vw / 375;
+      small {
+        display: block;
+        font-size: 12 * 100vw / 375;
+        line-height: 20 * 100vw / 375;
+      }
+      span {
+        padding: 4 * 100vw / 375 0 0 0;
+        font-size: 10 * 100vw / 375;
+        line-height: 15 * 100vw / 375;
+      }
+    }
+  }
+}
+
+//カート内フォーム
+@mixin label {
+  display: block;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  @include mq("sp") {
+    font-size: 12 * 100vw / 375;
+  }
+}
+@mixin require {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  background: $font_orange;
+  border: none;
+  border-radius: 3px;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 500;
+  color: $white;
+  &::before {
+    display: none;
+  }
+  &::after {
+    display: none;
+  }
+}
+@mixin inputText {
+  width: 100%;
+  height: 40px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 400;
+  outline: none;
+  &::placeholder {
+    color: #979797;
+  }
+  &:focus {
+    border: 1px solid $font_orange;
+  }
+  @include mq("sp") {
+    height: 40 * 100vw / 375;
+    padding: 9 * 100vw / 375 10 * 100vw / 375 7 * 100vw / 375;
+    border-radius: 5 * 100vw / 375;
+    font-size: 12 * 100vw / 375;
+    line-height: 2;
+  }
+}
+@mixin zipBtn {
+  display: block;
+  width: 100%;
+  max-width: 100px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  background: $font_black;
+  border: 1px solid $font_black;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 700;
+  color: $white;
+  transition-duration: 0.3s;
+  &:hover {
+    background: $white;
+    color: $font_black;
+  }
+  @include mq("tab") {
+    max-width: 100 * 100vw / 1240;
+    height: 40 * 100vw / 1240;
+    border-radius: 5 * 100vw / 1240;
+    font-size: 15 * 100vw / 1240;
+  }
+  @include mq("sp") {
+    height: 40 * 100vw / 375;
+    border-radius: 5 * 100vw / 375;
+    font-size: 13 * 100vw / 375;
+  }
+}
+@mixin cartSelect {
+  width: 225px;
+  height: 40px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  background: $white url("/img/common/select_arr.png") center right 11px no-repeat;
+  background-size: 8px auto;
+  border-radius: 5px;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 400;
+  @include mq("sp") {
+    width: 225 * 100vw / 375;
+    height: 40 * 100vw / 375;
+    padding: 9 * 100vw / 375 10 * 100vw / 375 7 * 100vw / 375;
+    border-radius: 5 * 100vw / 375;
+    font-size: 12 * 100vw / 375;
+    line-height: 2;
+    background: $white url("/img/common/select_arr.png") center right 11 * 100vw / 375 no-repeat;
+    background-size: 8 * 100vw / 375 auto;
+  }
+}
+@mixin cartMiniBtn {
+  display: block;
+  width: fit-content;
+  height: 40px;
+  margin: 0 0 0 auto;
+  padding: 0 10px;
+  border: 1px solid $cart_border;
+  border-radius: 5px;
+  background: $white;
+  color: $txtLink;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  transition-duration: 0.3s;
+  &:hover {
+    background: $cart_border;
+    color: $white;
+  }
+  @include mq("tab") {
+    height: 40 * 100vw / 1240;
+    padding: 0 10 * 100vw / 1240;
+    border-radius: 5 * 100vw / 1240;
+    font-size: 15 * 100vw / 1240;
+    line-height: 20 * 100vw / 1240;
+  }
+  @include mq("sp") {
+    height: 40 * 100vw / 375;
+    padding: 0 10 * 100vw / 375;
+    border-radius: 5 * 100vw / 375;
+    font-size: 13 * 100vw / 375;
+    line-height: 20 * 100vw / 375;
+  }
+}
